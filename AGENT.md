@@ -20,4 +20,4 @@ For AI agents working in this repo.
   woff2 psd ai zip, max 50 MB/file. Executables/scripts are blocked.
 - Only add assets the contributor made or may share. No stolen/paid packs.
 - Site base URL for canonical/sitemap: `SITE_URL` env at build, default
-  https://its2pawan-pack-library.vercel.app
+  https://library.its2pawan.online
